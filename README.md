@@ -72,10 +72,6 @@ The script prints a progress fraction each time step, plots `R(t)` for both mode
 
 The model does not include partial discharges, space-charge accumulation, moisture ingress, thermal transients, or defect- and cavity-driven non-uniform aging. Those mechanisms need separate submodels or experimental calibration. Treat the predicted lifetime gain as valid only within the assumed degradation regime, and validate before using it for engineering qualification.
 
-## License
-
-No license file is present in this repository. Add one before redistributing or reusing the code.
-
 ## Citation
 
 ```bibtex
