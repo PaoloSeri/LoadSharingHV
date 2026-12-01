@@ -71,18 +71,3 @@ The script prints a progress fraction each time step, plots `R(t)` for both mode
 ## Limitations
 
 The model does not include partial discharges, space-charge accumulation, moisture ingress, thermal transients, or defect- and cavity-driven non-uniform aging. Those mechanisms need separate submodels or experimental calibration. Treat the predicted lifetime gain as valid only within the assumed degradation regime, and validate before using it for engineering qualification.
-
-## Citation
-
-```bibtex
-@article{seri2026loadsharing,
-  author  = {Seri, P.},
-  title   = {A Load-Sharing Approach to Improved Reliability Assessment of High Voltage Cables},
-  journal = {IEEE Transactions on Power Delivery},
-  volume  = {41},
-  number  = {6},
-  pages   = {3614--3623},
-  year    = {2026},
-  doi     = {10.1109/TPWRD.2026.3718716}
-}
-```
