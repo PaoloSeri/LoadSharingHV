@@ -14,7 +14,7 @@ beta_t = 3;
 C0 = -log(0.999)/(165.^beta_e.*(30^beta_t)); %C0 for a reliability of 0.999 after 30yr @ 165 kV/mm
 
 %% Find C(Theta)
-%Flat specimens and cylindrical design
+%Planar specimens and planar design
 C = C0 * (li/l0)^2;
 
 Rp_tot = [];
